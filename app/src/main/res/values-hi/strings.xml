@@ -119,6 +119,7 @@
     <string name="trascrizione_non_riuscita">ट्रांसक्रिप्शन विफल रहा</string>
     <string name="il_modello_sul_telefono_non">फ़ोन पर मौजूद मॉडल अपेक्षित नहीं है: हटा दिया गया, दोबारा कोशिश करें</string>
     <string name="modello_non_valido_riprova">अमान्य मॉडल, दोबारा कोशिश करें</string>
+    <string name="processore_non_adatto">इस फ़ोन का प्रोसेसर ट्रांसक्रिप्शन के लिए उपयुक्त नहीं है</string>
     <string name="scaricamento_non_riuscito_errore">डाउनलोड विफल (त्रुटि %1$s)</string>
     <string name="scaricamento_interrotto">डाउनलोड रुक गया</string>
     <string name="il_file_scaricato_non_e">डाउनलोड की गई फ़ाइल अपेक्षित नहीं है: छोड़ दी गई, दोबारा कोशिश करें</string>

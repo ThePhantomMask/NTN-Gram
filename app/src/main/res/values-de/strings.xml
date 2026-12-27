@@ -119,6 +119,7 @@
     <string name="trascrizione_non_riuscita">Transkription fehlgeschlagen</string>
     <string name="il_modello_sul_telefono_non">Das Modell auf dem Telefon ist nicht das erwartete: gelöscht, versuche es erneut</string>
     <string name="modello_non_valido_riprova">Ungültiges Modell, versuche es erneut</string>
+    <string name="processore_non_adatto">Der Prozessor dieses Telefons unterstützt die Transkription nicht</string>
     <string name="scaricamento_non_riuscito_errore">Download fehlgeschlagen (Fehler %1$s)</string>
     <string name="scaricamento_interrotto">Download unterbrochen</string>
     <string name="il_file_scaricato_non_e">Die heruntergeladene Datei ist nicht die erwartete: verworfen, versuche es erneut</string>

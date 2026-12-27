@@ -12,6 +12,7 @@ endif ()
 
 # I telefoni Nothing con la Glyph Matrix hanno tutti un processore ARMv9: il prodotto scalare
 # e la moltiplicazione di matrici a interi rendono i modelli quantizzati molto più veloci.
+# Sugli altri telefoni Transcriber.kt controlla che il processore le abbia, prima di caricare la libreria.
 set(GGML_CPU_ARM_ARCH "armv8.2-a+fp16+dotprod+i8mm" CACHE STRING "")
 set(GGML_NATIVE OFF CACHE BOOL "")
 set(GGML_OPENMP OFF CACHE BOOL "")

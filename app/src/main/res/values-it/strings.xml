@@ -125,6 +125,7 @@
     <string name="trascrizione_non_riuscita">La trascrizione non è riuscita</string>
     <string name="il_modello_sul_telefono_non">Il modello sul telefono non è quello atteso: eliminato, riprova</string>
     <string name="modello_non_valido_riprova">Modello non valido, riprova</string>
+    <string name="processore_non_adatto">Il processore di questo telefono non supporta la trascrizione</string>
     <string name="scaricamento_non_riuscito_errore">Scaricamento non riuscito (errore %1$s)</string>
     <string name="scaricamento_interrotto">Scaricamento interrotto</string>
     <string name="il_file_scaricato_non_e">Il file scaricato non è quello atteso: l\'ho scartato, riprova</string>

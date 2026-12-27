@@ -23,7 +23,7 @@
 
 ## Scarica
 
-1. Controlla di avere **Android 16 o più recente** e un processore `arm64-v8a`.
+1. Controlla di avere **Android 13 o più recente** e un processore `arm64-v8a`.
 2. Apri le [release](../../releases) e scarica il file `NTN-Gram-build-….apk` più recente.
 3. Aprilo sul telefono: Android chiede di consentire l'installazione da questa fonte. Google Play Protect può avvisare che non conosce l'app.
 4. Entra con il tuo numero di Telegram. Una **guida** ti mostra le funzioni meno visibili, un passo alla volta.
@@ -250,7 +250,7 @@ I caratteri sono Geist, Gelasio e Doto, con licenza SIL Open Font License 1.1.
 
 ## Get the app
 
-1. Make sure you have **Android 16 or later** and an `arm64-v8a` processor.
+1. Make sure you have **Android 13 or later** and an `arm64-v8a` processor.
 2. Open the [releases](../../releases) and download the latest `NTN-Gram-build-….apk` file.
 3. Open it on your phone: Android will ask you to allow installs from this source. Google Play Protect may warn you that it doesn't recognize the app.
 4. Sign in with your Telegram number. A **guide** shows you the less visible features, one step at a time.

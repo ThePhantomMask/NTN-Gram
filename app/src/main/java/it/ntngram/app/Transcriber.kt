@@ -114,6 +114,10 @@ class Transcriber(private val context: Context, private val cipher: LocalCipher)
     fun downloadModel() {
         if (_model.value is ModelState.Downloading) return
         _downloadError.value = null
+        if (!processorSupported) {
+            _downloadError.value = tr(R.string.processore_non_adatto)
+            return
+        }
         // Stato subito, perché il lavoro parte sul thread dedicato e potrebbe aspettare un altro vocale.
         _model.value = ModelState.Downloading(0f)
         worker.execute {
@@ -185,6 +189,8 @@ class Transcriber(private val context: Context, private val cipher: LocalCipher)
 
     private fun ensureModel(): CohereModel {
         loaded?.let { return it }
+        // Prima dello scarico: su questi telefoni la libreria farebbe chiudere l'app.
+        if (!processorSupported) throw IOException(tr(R.string.processore_non_adatto))
         if (!downloaded()) download()
         // Un modello già sul telefono si controlla una volta per avvio dell'app.
         for (part in TranscriptionModel.files) {
@@ -320,6 +326,15 @@ class Transcriber(private val context: Context, private val cipher: LocalCipher)
         private const val IDLE_MS = 120_000L
         private const val KEEP_MS = 30L * 24 * 3_600_000L
     }
+}
+
+// La libreria è compilata con istruzioni che i processori meno recenti non hanno (vedi CMakeLists.txt di cohere).
+// Se l'elenco non si può leggere si prova comunque.
+private val processorSupported: Boolean by lazy {
+    val features = runCatching {
+        File("/proc/cpuinfo").useLines { lines -> lines.firstOrNull { it.startsWith("Features") } }
+    }.getOrNull()?.substringAfter(':')?.trim()?.split(' ')
+    features == null || features.containsAll(listOf("asimdhp", "asimddp", "i8mm"))
 }
 
 // Un file del modello: nome, peso e impronta SHA-256 per controllarlo.

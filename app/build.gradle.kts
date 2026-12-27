@@ -32,7 +32,7 @@ android {
 
     defaultConfig {
         applicationId = "it.ntngram.app"
-        minSdk = 36
+        minSdk = 33
         targetSdk = 37
         versionCode = System.getenv("GITHUB_RUN_NUMBER")?.toInt() ?: 1
         versionName = "1.0"

@@ -119,6 +119,7 @@
     <string name="trascrizione_non_riuscita">Transcription failed</string>
     <string name="il_modello_sul_telefono_non">The model on the phone is not the expected one: deleted, try again</string>
     <string name="modello_non_valido_riprova">Invalid model, try again</string>
+    <string name="processore_non_adatto">This phone’s processor doesn’t support transcription</string>
     <string name="scaricamento_non_riuscito_errore">Download failed (error %1$s)</string>
     <string name="scaricamento_interrotto">Download interrupted</string>
     <string name="il_file_scaricato_non_e">The downloaded file is not the expected one: discarded, try again</string>
